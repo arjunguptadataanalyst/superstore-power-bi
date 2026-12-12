@@ -1,0 +1,20 @@
+-- Run in DAX query view after refreshing the public project.
+EVALUATE
+SUMMARIZECOLUMNS (
+    SuperStore_Sales_Dataset[Category],
+    "Order lines", [Order lines],
+    "Distinct orders", [Distinct orders],
+    "Sales", [Net sales],
+    "Profit", [Total profit],
+    "Margin", [Profit margin]
+)
+ORDER BY [Sales] DESC
+
+EVALUATE
+ROW (
+    "Lines", [Order lines],
+    "Orders", [Distinct orders],
+    "Sales", [Net sales],
+    "Profit", [Total profit],
+    "Margin", [Profit margin]
+)
