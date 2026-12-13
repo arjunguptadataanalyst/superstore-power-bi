@@ -19,11 +19,11 @@ The Central region stood out. Furniture lost 1,534.79 there on sales of 105,505.
 
 The table and preview use all 2019 and 2020 sample rows. Sales and profit use the source units. Margin is the sum of profit divided by the sum of sales. Values are rounded independently.
 
-## Dashboard preview
+## Dashboard screenshot
 
-The static view below follows the first report page. It replaces the map with a ranked table and labels the order-line count explicitly.
+This screenshot shows the first page of the original Power BI report with region filters and a sales and profit map. The Orders card counts 5,901 lines across 3,003 distinct orders.
 
-![Superstore dashboard reconstruction showing monthly sales, profit, categories and the top eight states by sales.](superstore-report.png)
+![Superstore Power BI dashboard showing 1.57M in sales, 175.3K in profit, regional filters and a map of sales and profit across the United States.](superstore-power-bi-sales-dashboard.png)
 
 ## Open the editable report
 
