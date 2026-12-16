@@ -1,6 +1,6 @@
 # Superstore sales and profit dashboard in Power BI
 
-**Arjun Gupta · [Arjun Analyst](https://arjunguptadataanalyst.github.io/) · [Read the Power BI case study](https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html)**
+**Arjun Gupta · [Arjun Analyst](https://arjunguptadataanalyst.github.io/) · [Read the Power BI case study](https://arjunguptadataanalyst.github.io/retail-sales-power-bi.html) · [Dataset and .pbix on Kaggle](https://www.kaggle.com/datasets/arjunguptadatanalyst/superstore-sales-power-bi-dashboard-2019-2020)**
 
 Office Supplies led sales, yet Technology earned **51.6% of total profit** on only 30.1% of sales. I used the Superstore sample to compare the sales mix with the profit mix, then investigated the result by region.
 
